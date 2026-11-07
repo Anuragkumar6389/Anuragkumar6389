@@ -195,5 +195,5 @@ A data analysis and machine learning project focused on exploring bank loan data
 </p>
 
 <p align="center">
-  <strong>💻 Learn. Build. Improve. Repeat. 🚀</strong>
+  <strong>💻 Learn. Build. Improve. Repeat. . Consistent 🚀</strong>
 </p>
