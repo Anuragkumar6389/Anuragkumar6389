@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm Anurag Kumar
 
 ### 💻 B.Tech Computer Science & Engineering Student | Frontend Developer | MERN Stack Learner
@@ -85,14 +86,10 @@ A personal portfolio showcasing my skills, projects, education and certificates.
 
 - **Tech:** HTML, CSS, JavaScript
 - **Live Website:** [Visit Portfolio](https://anuragdeveloper-portfolio.netlify.app/)
--  <!---**Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Myportfolio) -->
 
 <p>
   <a href="https://anuragdeveloper-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Website-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" />
-  </a>
-  <a href="https://github.com/Anuragkumar6389/Myportfolio">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Website-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio Live Demo" />
   </a>
 </p>
 
@@ -119,14 +116,10 @@ A data analysis project focused on understanding and analyzing bank loan risk.
 
 - **Tech:** Python, Streamlit
 - **Live App:** [Open Project](https://bank-loan-risk-analysis-anurag.streamlit.app/)
--<!--- **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Bank-Loan-Risks-Analysis) -->
 
 <p>
   <a href="https://bank-loan-risk-analysis-anurag.streamlit.app/">
     <img src="https://img.shields.io/badge/Live_Demo-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  </a>
-  <a href="https://github.com/Anuragkumar6389/Bank-Loan-Risks-Analysis">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -165,7 +158,7 @@ A data analysis project focused on understanding and analyzing bank loan risk.
 ## 👀 Profile Visitors
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Anuragkumar6389&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Anuragkumar6389&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="GitHub Profile Views" />
 </p>
 
 ---
@@ -174,10 +167,10 @@ A data analysis project focused on understanding and analyzing bank loan risk.
 
 <p align="center">
   <a href="https://anuragdeveloper-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/🌐_My_Portfolio-Visit_Now-7C3AED?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/🌐_My_Portfolio-Visit_Now-7C3AED?style=for-the-badge" alt="My Portfolio" />
   </a>
   <a href="https://analytics.google.com/">
-    <img src="https://img.shields.io/badge/Google_Analytics-View_Dashboard-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+    <img src="https://img.shields.io/badge/Google_Analytics-View_Dashboard-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
   </a>
 </p>
 
@@ -203,7 +196,9 @@ A data analysis project focused on understanding and analyzing bank loan risk.
 ---
 
 <p align="center">
-  ### ✨ "Learning, Building, Improving — One Step at a Time."
-  <br />
-  **Thanks for visiting my GitHub profile!**
+
+### ✨ "Learning, Building, Improving — One Step at a Time."
+
+**Thanks for visiting my GitHub profile!**
+
 </p>
