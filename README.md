@@ -85,7 +85,7 @@ A personal portfolio showcasing my skills, projects, education and certificates.
 
 - **Tech:** HTML, CSS, JavaScript
 - **Live Website:** [Visit Portfolio](https://anuragdeveloper-portfolio.netlify.app/)
-- **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Myportfolio)
+-  <!---**Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Myportfolio) -->
 
 <p>
   <a href="https://anuragdeveloper-portfolio.netlify.app/">
@@ -119,7 +119,7 @@ A data analysis project focused on understanding and analyzing bank loan risk.
 
 - **Tech:** Python, Streamlit
 - **Live App:** [Open Project](https://bank-loan-risk-analysis-anurag.streamlit.app/)
-- **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Bank-Loan-Risks-Analysis)
+-<!--- **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Bank-Loan-Risks-Analysis) -->
 
 <p>
   <a href="https://bank-loan-risk-analysis-anurag.streamlit.app/">
