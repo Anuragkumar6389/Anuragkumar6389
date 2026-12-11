@@ -174,8 +174,14 @@ A data analysis and machine learning project focused on exploring bank loan data
 </p>
 
  
+## 👀 Profile Statistics
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Anuragkumar6389&label=REAL%20PROFILE%20VIEWS&color=6C63FF&style=for-the-badge" alt="Real Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Anuragkumar6389&label=Profile%20Views&color=6C63FF&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
 </p>
 
 <p align="center">
