@@ -1,137 +1,209 @@
 # 👋 Hi, I'm Anurag Kumar
 
-### B.Tech Computer Science & Engineering Student | Frontend Developer | MERN Stack Learner
+### 💻 B.Tech Computer Science & Engineering Student | Frontend Developer | MERN Stack Learner
 
-🎓 B.Tech 3rd Year Student at **Invertis University, Bareilly, Uttar Pradesh, India**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63F2&center=true&vCenter=true&width=650&lines=Frontend+Web+Developer;Learning+MERN+Stack+Development;Java+%7C+Data+Structures+%26+Algorithms;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
+</p>
 
-💻 Passionate about Frontend Development and Full Stack Web Development
-🚀 Currently Learning MERN Stack Development
-☕ Learning Java with Data Structures & Algorithms (DSA)
-🧠 Exploring Artificial Intelligence & Machine Learning
+<p align="center">
+  <img src="https://github.com/Anuragkumar6389.png" width="130" alt="Anurag Kumar GitHub Avatar" />
+</p>
+
+<p align="center">
+  <a href="https://anuragdeveloper-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-7C3AED?style=for-the-badge" alt="Portfolio" />
+  </a>
+  <a href="mailto:anurag638942@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/anurag-kumar-437a31364/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I am a Computer Science and Engineering student passionate about web development, programming, and technology. I enjoy building responsive websites, exploring modern technologies, and creating practical projects.
-
-- 🎯 Currently learning MERN Stack Development and DSA with Java.
-- 💡 Interested in developing real-world web applications.
-- 🌱 Improving my coding and problem-solving skills.
-- 🤝 Enjoy collaborating with developers and learning new technologies.
-- 🚀 Believe in consistency, creativity, and continuous improvement.
-- 💼 Open to internships, collaborations, and learning opportunities.
+- 🎓 B.Tech 3rd Year Student at **Invertis University, Bareilly, Uttar Pradesh, India**.
+- 💻 Interested in Frontend Development and Full Stack Web Development.
+- 🌱 Currently learning **MERN Stack Development**.
+- ☕ Learning **Java with Data Structures & Algorithms (DSA)**.
+- 🧠 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Building practical projects to improve my development skills.
+- 🎯 Goal: Become a skilled Full Stack Web Developer.
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🛠️ Tech Stack & Skills
 
 ### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+</p>
 
-### 🌐 Frontend Development
+### 🎨 Frontend Development
 
-\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/>   \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" alt="Bootstrap"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+</p>
 
-### ⚙️ MERN Stack (Learning)
+### ⚙️ Tools & Platforms
 
-\<p>   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB"/>   \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express.js"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/>   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
-### 🧠 Data Structures & Problem Solving
+### 📚 Currently Learning
 
-\<p>   \<img src="[https://img.shields.io/badge/DSA_with_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/DSA_with_Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="DSA with Java"/>   \<img src="[https://img.shields.io/badge/Problem_Solving-2E8B57?style=for-the-badge](https://img.shields.io/badge/Problem_Solving-2E8B57?style=for-the-badge)" alt="Problem Solving"/> \</p>
-
-### 🔧 Tools & Platforms
-
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>   \<img src="[https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="Netlify"/>   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/MERN_Stack-20232A?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+  <img src="https://img.shields.io/badge/Java_DSA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Full_Stack_Development-6C63FF?style=for-the-badge" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## 💼 Featured Projects
 
-### 🔢 1. Smart Calculator
+### 1. 🌐 Personal Portfolio Website
 
-A responsive calculator web application built using HTML, CSS, and JavaScript with a clean interface and interactive functionality.
+A personal portfolio showcasing my skills, projects, education and certificates.
 
-- **Live Demo:** [Open Website](https://smartcalc-anurag.netlify.app/)
-- **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Smart--Calculator-)
-- **Technologies:** HTML5, CSS3, JavaScript
-
-### 🌐 2. Personal Portfolio Website
-
-A personal portfolio website showcasing my technical skills, projects, certificates, and achievements.
-
+- **Tech:** HTML, CSS, JavaScript
 - **Live Website:** [Visit Portfolio](https://anuragdeveloper-portfolio.netlify.app/)
 - **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Myportfolio)
-- **Technologies:** HTML5, CSS3, JavaScript
 
-### 📈 3. Bank Loan Risk Analysis
+<p>
+  <a href="https://anuragdeveloper-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Website-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
+  <a href="https://github.com/Anuragkumar6389/Myportfolio">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-A data analysis and machine learning project focused on exploring bank loan data and understanding loan risk patterns.
+### 2. 🧮 Smart Calculator
 
+A responsive calculator project with a clean and user-friendly interface.
+
+- **Tech:** HTML, CSS, JavaScript
+- **Live Demo:** [Open Smart Calculator](https://smartcalc-anurag.netlify.app/)
+- **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Smart--Calculator-)
+
+<p>
+  <a href="https://smartcalc-anurag.netlify.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Open_Calculator-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
+  <a href="https://github.com/Anuragkumar6389/Smart--Calculator-">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+### 3. 📊 Bank Loan Risk Analysis
+
+A data analysis project focused on understanding and analyzing bank loan risk.
+
+- **Tech:** Python, Streamlit
 - **Live App:** [Open Project](https://bank-loan-risk-analysis-anurag.streamlit.app/)
 - **Source Code:** [GitHub Repository](https://github.com/Anuragkumar6389/Bank-Loan-Risks-Analysis)
-- **Technologies:** Python, Pandas, Scikit-learn, Matplotlib, Streamlit
+
+<p>
+  <a href="https://bank-loan-risk-analysis-anurag.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Anuragkumar6389/Bank-Loan-Risks-Analysis">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🏆 GitHub Achievements & Trophies
+## 📜 Certifications
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Anuragkumar6389&theme=discord&no-frame=true&row=2&column=4](https://github-profile-trophy.vercel.app/?username=Anuragkumar6389\&theme=discord\&no-frame=true\&row=2\&column=4)" alt="Anurag Kumar GitHub Trophies" width="100%"/>
-\</p>
+- Android Developer Virtual Internship — AICTE & EduSkills / Google.
+- Microsoft & EY AI Skills Passport.
+- LLM for Young Developers.
+- AWS Training / Certificate.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Anuragkumar6389&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Anuragkumar6389\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" height="180"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Anuragkumar6389&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Anuragkumar6389\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" height="180"/> \</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Anuragkumar6389&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuragkumar6389&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
----
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Anuragkumar6389&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-## 🔥 GitHub Contribution Streak
+<p align="center">
+  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anuragkumar6389&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=Anuragkumar6389&theme=dark&hide_border=true&background=0D1117&ring=F59E0B&fire=F97316&currStreakLabel=F59E0B&sideLabels=22D3EE&currStreakNum=FFFFFF&sideNums=22D3EE&dates=94A3B8](https://streak-stats.demolab.com/?user=Anuragkumar6389\&theme=dark\&hide_border=true\&background=0D1117\&ring=F59E0B\&fire=F97316\&currStreakLabel=F59E0B\&sideLabels=22D3EE\&currStreakNum=FFFFFF\&sideNums=22D3EE\&dates=94A3B8)" alt="GitHub Contribution Streak" width="90%"/> \</p>
-
----
-
-## 📈 My GitHub Activity
-
-\<p align="center">   \<img src="[https://ghchart.rshah.org/6C63FF/Anuragkumar6389](https://ghchart.rshah.org/6C63FF/Anuragkumar6389)" alt="GitHub Contribution Graph" width="100%"/> \</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Anuragkumar6389&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
 
 ---
 
 ## 👀 Profile Visitors
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Anuragkumar6389&label=Profile%20Views&color=6C63FF&style=for-the-badge](https://komarev.com/ghpvc/?username=Anuragkumar6389\&label=Profile%20Views\&color=6C63FF\&style=for-the-badge)" alt="Profile Visitors"/> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Anuragkumar6389&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-## 🌐 Portfolio & Website Analytics
+## 🌐 Portfolio & Analytics
 
-\<p align="center">   \<a href="[https://anuragdeveloper-portfolio.netlify.app/](https://anuragdeveloper-portfolio.netlify.app/)">     \<img src="[https://img.shields.io/badge/Visit%20My-Portfolio-6C63FF?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Visit%20My-Portfolio-6C63FF?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="Visit Portfolio"/>   \</a>   \<a href="[https://analytics.google.com/](https://analytics.google.com/)">     \<img src="[https://img.shields.io/badge/Google%20Analytics-View%20Dashboard-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white](https://img.shields.io/badge/Google%20Analytics-View%20Dashboard-E37400?style=for-the-badge\&logo=googleanalytics\&logoColor=white)" alt="Google Analytics"/>   \</a> \</p>
-
-\<p align="center">   Track website visitors, active users, page views, and website performance through Google Analytics. \</p>
+<p align="center">
+  <a href="https://anuragdeveloper-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/🌐_My_Portfolio-Visit_Now-7C3AED?style=for-the-badge" />
+  </a>
+  <a href="https://analytics.google.com/">
+    <img src="https://img.shields.io/badge/Google_Analytics-View_Dashboard-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 📫 Connect With Me
+## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/Anuragkumar6389](https://github.com/Anuragkumar6389)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/anurag-kumar-437a31364/](https://www.linkedin.com/in/anurag-kumar-437a31364/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://anuragdeveloper-portfolio.netlify.app/](https://anuragdeveloper-portfolio.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="mailto\:anurag638942\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Anuragkumar6389">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/anurag-kumar-437a31364/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:anurag638942@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://anuragdeveloper-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<strong>⭐ Thanks for visiting my GitHub profile!\</strong>
-\</p>
-
-\<p align="center">
-&#x20; Feel free to explore my repositories, check out my projects, and connect with me.
-\</p>
-
-\<h3 align="center">💻 Learn. Build. Improve. Repeat. 🚀\</h3>
+<p align="center">
+  ### ✨ "Learning, Building, Improving — One Step at a Time."
+  <br />
+  **Thanks for visiting my GitHub profile!**
+</p>
