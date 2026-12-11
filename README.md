@@ -183,7 +183,6 @@ A data analysis and machine learning project focused on exploring bank loan data
     alt="Profile Visitors"
   />
 </p>
-
 ---
 
 <p align="center">
